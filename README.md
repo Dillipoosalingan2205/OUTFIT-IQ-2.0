@@ -12,6 +12,6 @@
 ⚛️ React · ⚡ Vite · 🎨 CSS · 🟨 JavaScript
 
 ### 🌐 Live Demo
-🚀 **[Visit OutfitIQ](YOUR_VERCEL_URL_HERE)**
+🚀 **[Visit OutfitIQ](https://outfit-iq-one.vercel.app)**
 
 💜 *Your Wardrobe. Your Rules. Your Best Look.*
